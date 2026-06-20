@@ -1,0 +1,1279 @@
+.headerBackground{
+    background-image: URL(/Users/michaelhoward/Desktop/WDV119/readysettravel/IMG/hero-bg.jpg);
+    background-size: 100% 120%;
+    background-repeat: no-repeat;
+    background-position: center bottom;
+    height: 540px;
+    width: 100%;
+}
+
+.header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    flex-grow: 1;
+    align-items: center;
+    background-color: #E7ECF3;
+    padding-left: 225px;
+    padding-right: 225px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+#logo{
+    height: 24px;
+    width: auto;
+}
+
+.topNav{
+    display: flex;
+    flex-direction: row;
+    justify-items: center;
+    align-items: center;
+    text-align: center;
+    list-style-type: none;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    font-family: 'Roboto', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.navOptions{
+    margin-left: 30px;
+    color: #222222;
+    text-decoration-line: none;
+    font-family: 'Roboto', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+a:link, a:visited{
+    text-decoration: none;
+    color: #222222;
+    cursor: pointer;
+}
+
+#bookTrip{
+    background-color: #EE8A5A;
+    height: 40px;
+    width: 160px;
+    color: #FFFFFF;
+    border: none;
+    box-shadow: 2px 2px 5px #EE8A5A;
+}
+
+#mainPic{
+    color: #FFFFFF;
+    margin-left: 225px;
+    margin-top: 130px;
+}
+
+#headerText h1{
+    font-size: 48px;
+    margin-bottom: 0px;
+    padding-top: 30px;
+    font-family: 'Abril Fatface', cursive;
+}
+
+#headerText h4{
+    font-size: 20px;
+    margin-top: 15px;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400;
+}
+
+.search{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #587C93;
+    margin-top: 30px;
+    padding-top: 10px;
+    padding-bottom: 30px;
+    margin-left: 225px;
+    margin-right: 225px;
+    margin-bottom: 10px;
+    min-width: 550px;
+}
+
+.search h3{
+    color: #FFFFFF;
+    font-family: 'Abril Fatface', cursive;
+    font-size: 33px;
+    margin-top: 0;
+    margin-bottom: 5px;
+    padding-top: 10px;
+    letter-spacing: 1px;
+}
+
+#searchBar{
+    width: 30rem;
+    height: 50px;
+    margin-top: 10px;
+}
+
+#submitSearch{
+    background-color: #EE8A5A;
+    color: #FFFFFF;
+    border: none;
+    height: 50px;
+    width: 170px;
+    float: right;
+    margin-top: 10px;
+}
+
+.trending{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #E7ECF380;
+    margin-top: 35px;
+    padding-bottom: 30px;
+}
+
+.trending h3{
+    color: #222222;
+    font-family: 'Abril Fatface', cursive;
+    font-size: 33px;
+    margin-top: 0;
+    margin-bottom: 5px;
+    padding-top: 20px;
+    letter-spacing: 1px;
+}
+
+.trending h5{
+    color: #444444;
+    font-size: 15px;
+    margin-top: 5px;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 200;
+}
+
+.tours{
+    margin-top: 20px;
+    display: grid;
+    grid: 280px / 300px 300px 300px;
+    gap: 25px;
+}
+
+.tours img{
+    height: 150px;
+    width: 300px;
+}
+
+.tourTile{
+    background-color: #FFFFFF;
+    box-shadow: 5px 5px 5px #22222260;
+}
+
+.tourTile h4{
+    font-size: 16px;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400;
+    padding-top: 15px;
+    padding-left: 30px;
+}
+
+.tourTile h5{
+    font-size: 15px;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 300;
+    padding-left: 30px;
+}
+
+.tourBook{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: baseline;
+    padding-right: 15px;
+    padding-top: 10px;
+    padding-bottom: 15px;
+}
+
+.tourBook h4{
+    font-size: 20px;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400;
+}
+
+.tourBook button{
+    background-color: #EE8A5A;
+    color: #FFFFFF;
+    border: none;
+    height: 40px;
+    width: 130px;
+}
+
+#orangeText{
+    color: #EE8A5A;
+}
+
+.perfectTrip{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.perfectTrip h3{
+    color: #222222;
+    font-family: 'Abril Fatface', cursive;
+    font-size: 33px;
+    margin-top: 0;
+    margin-bottom: 5px;
+    padding-top: 20px;
+    letter-spacing: 1px;
+}
+
+.perfectTrip h5{
+    color: #444444;
+    font-size: 15px;
+    margin-top: 5px;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 200;
+}
+
+.planning{
+    display: grid;
+    grid: 120px / 150px 150px 150px;
+    margin-top: 40px;
+    gap: 20px;
+    justify-items: center;
+}
+
+.planType{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.planType p{
+    margin-top: 10px;
+    font-size: 16px;
+    font-family: 'Roboto', sans-serif;
+}
+
+.destinations{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+}
+
+.destinations h3{
+    color: #222222;
+    font-family: 'Abril Fatface', cursive;
+    font-size: 33px;
+    margin-top: 0;
+    margin-bottom: 5px;
+    padding-top: 20px;
+    letter-spacing: 1px;
+}
+
+.destinations h5{
+    color: #444444;
+    font-size: 15px;
+    margin-top: 5px;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 200;
+}
+
+.row{
+    display: flex;
+    flex-direction: row;
+    padding: 8px 8px;
+    justify-content: center;
+    align-items: center;
+}
+
+.column{
+    display: flex;
+    flex-direction: column;
+    padding: 8px 8px 0 8px;
+}
+
+.column img{
+    margin-top: 15px;
+    vertical-align: middle;
+}
+
+#peru, #france{
+    height: 200px;
+    width: 220px;
+}
+
+#italy{
+    height: 415px;
+    width: 350px;
+}
+
+#australia, #brazil{
+    height: 200px;
+    width: 350px;
+}
+
+.bottom-left {
+    position: absolute;
+    bottom: 30px;
+    left: 16px;
+    font-family: 'Roboto', sans-serif;
+}
+
+.bottom-left-second {
+    position: absolute;
+    bottom: 16px;
+    left: 16px;
+    font-size: 14px;
+    font-weight: 300;
+    font-family: 'Roboto', sans-serif;
+}
+
+.textContainer{
+    position: relative;
+    text-align: center;
+    color: white;
+}
+
+.footer{
+    background-color: #587C93;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    margin-top: 25px;
+    padding-top: 80px;
+    padding-bottom: 50px;
+    padding-left: 225px;
+    padding-right: 225px;
+}
+
+.companyInfo{
+    display: flex;
+    flex-direction: column;
+}
+
+#invertLogo{
+    height: 24px;
+    width: 183px;
+    filter: invert(1) grayscale(1);
+}
+
+.companyInfo p{
+    width: 230px;
+    color: #FFFFFF;
+    font-family: 'Roboto', sans-serif;
+    font-size: 14px;
+    font-weight: 300;
+    margin-top: 15px;
+}
+
+.socialMedia{
+    display: flex;
+    flex-direction: row;
+    margin-left: 0;
+    margin-top: 25px;
+}
+
+.socialMedia img{
+    height: 60px;
+    width: 60px;
+}
+
+.contact{
+    display: flex;
+    flex-direction: column;
+    color: #FFFFFF;
+}
+
+.contact h4{
+    font-family: 'Roboto', sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+}
+
+.contact p{
+    font-family: 'Roboto', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+#address, #phone{
+    margin-top: 30px;
+}
+
+.bottomNav{
+    margin-top: 30px;
+}
+
+.bottomNav a{
+    color: #FFFFFF;
+    font-family: 'Roboto', sans-serif;
+    font-size: 16px;
+}
+
+.bottomNav li{
+    margin-bottom: 10px;
+}
+
+#links{
+    font-family: 'Roboto', sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+    color: #FFFFFF;
+}
+
+/*Drop Down Menu*/
+
+.dropbtn{
+    background-color: #EE8A5A;
+    color: #FFFFFF;
+    height: 40px;
+    width: 160px;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    box-shadow: 2px 2px 5px #EE8A5A;
+}
+
+.dropNav{
+    position: relative;
+    display: none;
+    /*Display will switch to inline-block at 990*/
+}
+
+.dropdownContent{
+    display: none;
+    position: absolute;
+    background-color: #E7ECF3;
+    width: 160px;
+    z-index: 1;
+
+
+}
+
+.dropdownContent a{
+    color: #222222;
+    font-family: 'Roboto', sans-serif;
+    text-decoration: none;
+    display: block;
+    text-align: center;
+    padding-top: 7px;
+    padding-bottom: 5px;
+}
+
+.show{
+    display: block;
+}
+
+
+
+
+/*About Stylings*/
+.aboutInfo{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    margin-top: 5rem;
+    margin-bottom: 3rem;
+    padding-right: 10rem;
+    font-size: 16px;
+    font-family: "Roboto", sans-serif;
+}
+
+#travelerImg{
+    padding-top: 2rem;
+    width: 200px;
+    height: 150px;
+}
+
+.services{
+    display: flex;
+    flex-direction: column;
+    background-color: #E7ECF3;
+    justify-content: center;
+    align-items: center;
+    padding-top: 1.25rem;
+}
+
+.services h2{
+    font-family: "Abril Fatface", sans-serif;
+    font-size: 40px;
+}
+
+.serviceTypes{
+    display: flex;
+    flex-direction: row;
+    align-items: baseline;
+    justify-content: space-between;
+    padding-top: 2rem;
+    width: 50%;
+}
+
+.serviceExample{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 150px;
+    padding-bottom: 2rem;
+}
+
+.serviceExample img{
+    height: 150px;
+    width: 150px;
+    padding-bottom: 0.75rem;
+}
+
+.serviceExample p{
+    font-size: 16px;
+    font-family: 'Roboto', sans-serif;
+}
+
+.contactUs{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-top: 2rem;
+    background-color: #587C93;
+    margin-left: 12%;
+    margin-right: 12%;
+    margin-top: 2rem;
+    margin-bottom: 3rem;
+}
+
+.contactUs h2{
+    font-size: 40px;
+    font-family: 'Abril Fatface', sans-serif;
+    color: #FFFFFF;
+    padding-bottom: 1rem;
+}
+
+#email, #message{
+    width: 881px;
+    height: 40px;
+}
+
+#message{
+    height: 97px;
+}
+
+#name, #phoneNumber, #destination, #travelDate{
+    width: 418px;
+    height: 40px;
+}
+
+#phoneNumber, #travelDate{
+    margin-left: 2.2rem;
+}
+
+#name, #email, #destination, #message{
+    margin-bottom: 1rem;
+}
+
+#submit{
+    margin-left: 39%;
+    margin-right: auto;
+    margin-bottom: 2rem;
+    background-color: #EE8A5A;
+    width: 171px;
+    height: 40px;
+    color: #FFFFFF;
+    font-size: 20px;
+    font-family: 'Robot', sans-serif;
+}
+
+/*Destination Stylings*/
+
+.destinationInfo{
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    font-size: 20px;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+.popularDestinations{
+    display: grid;
+    grid: 640px / auto auto auto;
+    grid-gap: 10px;
+    justify-content: center;
+    align-items: baseline;
+    background-color: #E7ECF3;
+    padding-top: 1rem;
+    padding-bottom: 2rem;
+}
+
+.destinationType{
+    display: flex;
+    flex-direction: column;
+    width: 350px;
+    height: 600px;
+    align-items: center;
+    background-color: #FFFFFF;
+    box-shadow: 5px 5px 5px #22222260;
+}
+
+.destinationType img{
+    height: 372px;
+    width: 350px;
+    padding-bottom: 1rem;
+}
+
+.destinationType h4{
+    font-size: 20px;
+    font-family: 'Roboto', sans-serif;
+    padding-bottom: 0.75rem;
+}
+
+.destinationType p{
+    font-size: 16px;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 100;
+    padding-left: 0.75rem;
+}
+
+/*Tours Styling*/
+
+.tourIntro{
+    margin-top: 2rem;
+    background-color: #E7ECF3;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    padding-left: 9rem;
+    padding-right: 9rem;
+    text-align: center;
+    font-family: 'Roboto', sans-serif;
+}
+
+.tourExamples{
+    display: flex;
+    flex-direction: column;
+    margin-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+.tourTypes{
+    display: flex;
+    flex-direction: row;
+    background-color: #E7ECF3;
+    box-shadow: 5px 5px 5px #22222260;
+    justify-content: center;
+    align-items: center;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 2rem;
+}
+
+.tourTypes img{
+    width: 250px;
+    height: 150px;
+}
+
+.tourInfo{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 476px;
+    height: 150px;
+}
+
+.tourInfo h3{
+    padding-bottom: 1rem;
+    padding-left: 1rem;
+    font-size: 33px;
+    font-family: "Abril Fatface";
+}
+
+.tourInfo p{
+    padding-bottom: 1rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    font-family: 'Roboto', sans-serif;
+    font-size: 14px;
+}
+
+.tourLocation{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    background-color: #FFFFFF;
+    width: 330px;
+    margin-left: 4rem;
+}
+
+.tourLocation p{
+    padding-bottom: 0.25rem;
+    padding-top: 0.25rem;
+}
+
+.tourLocation img{
+    height: 23px;
+    width: 14px;
+}
+
+.tourPrice{
+    display: flex;
+    flex-direction: column;
+    background-color: #587C93;
+    height: 150px;
+    width: 200px;
+    justify-content: center;
+    align-items: center;
+}
+
+.tourPrice h3{
+    color: #FFFFFF;
+    font-size: 33px;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 200;
+    padding-bottom: 0.25rem;
+}
+
+.tourPrice h4{
+    font-size: 20px;
+    font-family: 'Roboto', sans-serif;
+    color: #FFFFFF;
+    font-weight: 100;
+    padding-bottom: 0.75rem;
+}
+
+.bookNow{
+    height: 40px;
+    width: 157px;
+    background-color: #EE8A5A;
+    color: #FFFFFF;
+    font-size: 16px;
+    font-family: 'Roboto', sans-serif;
+    border: none;
+}
+
+/*Blog Stylings*/
+
+.blogIntro{
+    display: flex;
+    justify-content: center;
+    background-color: #E7ECF3;
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    font-size: 16px;
+    font-family: 'Roboto', sans-serif;
+    text-align: center;
+
+}
+
+.blogIntro p{
+    width: 832px;
+}
+
+.recentBlogs{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+.blogPosts{
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.blogArticle{
+    display: flex;
+    flex-direction: row;
+    margin-bottom: 2rem;
+    box-shadow: 5px 5px 5px #22222260;
+}
+
+.blogArticle img{
+    height: 185px;
+    width: 185px;
+}
+
+.blogInfo{
+    display: flex;
+    flex-direction: column;
+    padding-left: 1rem;
+    padding-top: 1rem;
+}
+
+.blogInfo h5{
+    font-family: 'Roboto', sans-serif;
+    font-size: 15px;
+    font-weight: 100;
+    padding-bottom: 0.5rem;
+}
+
+.blogInfo h4{
+    font-family: 'Roboto', sans-serif;
+    font-size: 18px;
+    padding-bottom: 1rem;
+    padding-left: 1rem;
+    padding-right: 2rem;
+    width: 502px;
+}
+
+.blogInfo p{
+    font-family: 'Roboto', sans-serif;
+    font-size: 15px;
+    font-weight: 200;
+    width: 502px;
+    padding-left: 1rem;
+    padding-right: 2rem;
+    padding-bottom: 0.5rem;
+}
+
+.blogInfo button{
+    height: 36px;
+    width: 129px;
+    margin-left: 10rem;
+    border: none;
+    background-color: #EE8A5A;
+    color: #FFFFFF;
+    font-family: 'Roboto', sans-serif;
+}
+
+
+/*Responsive Design*/
+
+@media screen and (max-width: 1155px) {
+    /*Responsive for index page*/
+    
+        .row{
+            display: flex;
+            flex-direction: column;
+        }
+    
+        #peru, #france, #italy, #australia, #brazil{
+            width: 500px;
+            height: 400px;
+        }
+    
+        .search form{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+    
+        /*Responsive for about page*/
+    
+        .contactUs{
+            margin-left: 0;
+            margin-right: 0;
+            width: max-content;
+            justify-content: space-around;
+            align-items: center;
+        }
+    
+        #name, #phoneNumber, #email, #destination, #travelDate, #message{
+            margin-left: 1.2rem;
+            margin-right: 1.2rem;
+            margin-bottom: 1rem;
+            max-width: 366px;
+        }
+    
+        #email, #message{
+            max-width: 800px;
+        }
+    
+        /*Destinations - None Needed*/
+        /*Tours - None Needed*/
+        /*Blog - None Needed*/
+    }
+    
+@media screen and (max-width: 990px) {
+
+    /*Responsiveness for Whole Site*/
+
+    .dropNav{
+        display: inline-block;
+    }
+
+    .topNav{
+        display: none;
+    }
+
+    #mainPic{
+        margin-left: 8.5rem;
+        margin-top: 4.5rem;
+    }
+
+    .footer{
+        flex-direction: column;
+        align-items: center;
+        padding-bottom: 20px;
+    }
+
+    .contact{
+        padding-top: 20px;
+        text-align: center;
+    }
+
+    #links{
+        padding-top: 20px;
+    }
+
+    .footer nav{
+        text-align: center;
+    }
+
+    .companyInfo{
+        text-align: center;
+        align-items: center;
+    }
+
+    /*Responsive for index.html*/
+
+    .tours{
+        margin-top: 20px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    /*Resposiveness for About*/
+
+    .aboutInfo{
+        padding-left: 2rem;
+    }
+
+    .aboutInfo p{
+        padding-left: 2rem;
+    }
+
+    /*Responsiveness for Desintations*/
+
+    .popularDestinations{
+        grid: 640px / auto auto;
+        gap: 2rem;
+    }
+
+    .destinationType{
+        margin-top: 1rem;
+    }
+
+    .destinationInfo h4{
+        margin-left: auto;
+        margin-right: auto;
+        padding-left: 1rem;
+        padding-right: 1rem;
+        font-size: 18px;
+    }
+
+    /*Responsive for Tours - None Needed*/
+
+    /*Responsiveness for Blog*/
+
+    .blogPosts{
+        margin-right: 1rem;
+    }
+}
+
+@media screen and (max-width: 815px) {
+
+    /*Responsiveness Site Wide*/
+
+    .header{
+        padding-right: 4rem;
+        padding-left: 4rem;
+        justify-content: space-around;
+    }
+
+    #mainPic{
+        margin-left: 5rem;
+        margin-top: 5rem;
+    }
+
+    .search{
+        margin-left: 8rem;
+    }
+
+    /*Resposiveness for About*/
+
+    .serviceTypes{
+        gap: 1rem;
+        justify-content: center;
+        align-items: baseline;
+    }
+
+    .contactUs{
+        justify-content: center;
+        align-items: center;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    .contactUs form{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    #name, #phoneNumber, #email, #travelDate, #destination, #message{
+        min-width: 700px;
+        max-width: 700px;
+    }
+
+    /*Responsiveness for Destinations - None Needed*/
+
+    /*Responsiveness for Tours*/
+
+    .tourTypes{
+        margin-right: 1rem;
+        margin-left: 1rem;
+    }
+    .tourTypes img{
+        width: 200px;
+        height: 150px;
+    }
+
+    .tourInfo{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        width: 400px;
+        height: 150px;
+    }
+
+    .tourInfo h3{
+        padding-bottom: 1rem;
+        padding-left: 1rem;
+        font-size: 24px;
+        font-family: "Abril Fatface";
+    }
+
+    .tourLocation img{
+        height: 15px;
+        width: 10px;
+    }
+
+    .tourLocation{
+        margin-left: 2rem;
+    }
+
+    .tourPrice{
+    display: flex;
+    flex-direction: column;
+    background-color: #587C93;
+    height: 150px;
+    width: 200px;
+    justify-content: center;
+    align-items: center;
+}
+
+/*Responsiveness for Blog*/
+
+    .recentBlogs{
+        flex-direction: column;
+        margin-left: 1rem;
+        margin-right: 1rem;
+        gap: 1rem;
+        align-items: center;
+    }
+
+    .blogIntro p{
+        width: 750px;
+    }
+}
+
+@media screen and (max-width: 380px) {
+    
+    /*Header and Footer - All Pages*/
+    .header{
+        margin-right: 0;
+        padding-left: 1.5rem;
+        justify-content: space-between;
+    }
+
+    #headerText h1{
+        font-size: 42px;
+    }
+    
+    #logo{
+        padding-right: 1.5rem;
+        width: 170px;
+        height: auto;
+    }
+
+    .dropbtn{
+        width: 130px;
+    }
+
+    #mainPic{
+        margin-left: 2rem;
+        margin-top: 4.5rem;
+    }
+
+
+    .footer{
+        flex-direction: column;
+        margin-left: 0;
+        padding-left: 0;
+        padding-right: 0;
+        justify-content: center;
+        align-items: center;
+        width: 375px;
+    }
+
+    .companyInfo{
+        margin-bottom: 2rem;
+    }
+    .contact{
+        margin-bottom: 2rem;
+    }
+
+    /*Index Responsiveness*/
+
+    .search{
+        margin-left: 0.5rem;
+        min-width: 0;
+        width: 360px;
+    }
+
+    .search h3{
+        font-size: 20px;
+    }
+
+    #searchBar{
+        width: 330px;
+    }
+
+    #search form{
+        width: 360px;
+    }
+
+    .perfectTrip h5{
+        padding-left: 1rem;
+    }
+
+    .planning{
+        grid: 120px / 150px;
+    }
+
+    .destinations h3{
+        font-size: 30px;
+    }
+
+    #peru, #france, #italy, #australia, #brazil{
+        width: 350px;
+        height: auto;
+    }
+
+    /*About Responsiveness*/
+
+    .aboutInfo{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        margin-left: auto;
+        margin-right: auto;
+        width: 300px;
+        margin-top: 1rem;
+    }
+
+    #travelerImg{
+        margin-bottom: 1rem;
+        padding-top: 0;
+    }
+
+    .serviceTypes{
+        flex-direction: column;
+    }
+
+    #name, #phoneNumber, #email, #travelDate, #destination, #message{
+        min-width: 300px;
+        max-width: 300px;
+    }
+
+    #submit{
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    /*Destination Responsiveness*/
+
+    .popularDestinations{
+        grid: 640px / auto;
+        gap: 0.25rem;
+    }
+
+    /*Tours Responsiveness*/
+
+    .tourIntro{
+        font-size: 14px;
+        max-width: 375px;
+        margin-right: 0;
+        padding-left: 0.5rem;
+        padding-right: 0.5rem;
+    }
+
+    .tourIntro h5{
+        max-width: 300px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .tourTypes{
+        flex-direction: column;
+        padding-top: 1rem;
+    }
+
+
+    .tourInfo{
+        width: 340px;
+    }
+
+    .tourLocation{
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .tourPrice{
+        width: 343px;
+    }
+
+    /*Blog Responsiveness*/
+
+
+    .blogArticle{
+        flex-direction: column;
+        margin-left: 1rem;
+        margin-right: 1rem;
+        align-items: center;
+    }
+
+    .blogArticle{
+        max-width: 360px;
+    }
+
+    .blogArticle h4, .blogArticle p{
+        width: 330px;
+    }
+
+    .blogInfo{
+        max-width: 350px;
+        padding-bottom: 1rem;
+    }
+
+    .blogInfo button{
+        margin-left: auto;
+        margin-right: auto;
+        margin-top: 1rem;
+    }
+
+    .blogPosts{
+        margin-left: 0;
+        margin-right: 0;
+    }
+}

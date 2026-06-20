@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Blog - ReadySetTravel</title>
+        <link rel="stylesheet" href="CSS/reset.css">
+        <link rel="stylesheet" href="CSS/styles.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    </head>
+<body>
+    <header class="headerBackground">
+        <article class="header" id="aboutHeader">
+            <a href="index.html"><img src="IMG/ReadySetTravel.png" alt="ReadySetTravel Logo" id="logo"></a>
+            <nav>
+                <ul class="topNav">
+                    <li class="navOptions"><a href="about.html">About</a></li>
+                    <li class="navOptions"><a href="destinations.html">Destinations</a></li>
+                    <li class="navOptions"><a href="tours.html">Tours</a></li>
+                    <li class="navOptions"><a href="blog.html"  style="font-weight: 600;">Blog</a></li>
+                    <li class="navOptions"><button type="button" id="bookTrip">Book a Trip</button></li>
+                </ul>
+            </nav>
+            <div class="dropNav">
+                <button onclick="myFunction()" class="dropbtn">Menu</button>
+                <div id="myDropdown" class="dropdownContent">
+                    <a href="about.html">About</a>
+                    <a href="destinations.html">Destinations</a>
+                    <a href="tours.html">Tours</a>
+                    <a href="blog.html">Blog</a>
+                </div>
+            </div>
+        </article>
+        <figure id="mainPic">
+            <section id="headerText">
+                <h1>ReadySetTravel Blog</h1>
+                <h4>The information you need to get the most out of your travel experience</h4>
+            </section>
+        </figure>
+    </header>
+    <main>
+        <section class="blogIntro">
+            <p>Join us as we explore hidden gems, share insider tips, and offer inspiration for your next adventure. Whether you're a 
+                seasoned traveler or a newbie looking for tops, our blog has something for everyone. So sit back, relax, and let's 
+                explore the world together.
+            </p>
+        </section>
+        <section class="recentBlogs">
+            <article class="blogPosts">
+                <figure class="blogArticle travelBlog" id="blogArticle">
+                    <img src="imgBlog/europevillage.jpg" alt="European village sitting in the mountains">
+                    <div class="blogInfo">
+                        <h5>Travel</h5>
+                        <h4>Off the Beaten Path: Discovering Hidden Gems in Europe</h4>
+                        <p>Uncover the lesser-known destinations in Europe that offer unique 
+                            experiences, stunning scenery, and rich history.</p>
+                        <button>Read More</button>
+                    </div>
+                </figure>
+                <figure class="blogArticle tipsBlog" id="tipsBlog">
+                    <img src="imgBlog/backpacker.jpg" alt="Single backpacker looking out over the mountains">
+                    <div class="blogInfo">
+                        <h5>Tips</h5>
+                        <h4>Solo Travel: The Ultimate Guide to Exploring the World on Your Own</h4>
+                        <p>Discover the freedom and adventure of solo travel, and learn tips and 
+                            tricks for staying safe and making the most out of your journey.
+                        </p>
+                        <button>Read More</button>
+                    </div>
+                </figure>
+                <figure class="blogArticle toursBlog">
+                    <img src="imgBlog/food.jpg" alt="Presentation of a gourmet dish with chef in the background">
+                    <div class="blogInfo">
+                        <h5>Tours</h5>
+                        <h4>Taste the World: Culinary Adventures That Will Satisfy Your Wanderlust</h4>
+                        <p>Explore the diverse flavors and cuisines of the world with these culinary-
+                            focused travel experiences.</p>
+                        <button>Read More</button>
+                    </div>
+                </figure>
+                <figure class="blogArticle tipsBlog">
+                    <img src="imgBlog/biking.jpg" alt="Bicyclist sitting on a bench looking at the ocean">
+                    <div class="blogInfo">
+                        <h5>Tips</h5>
+                        <h4>Going Green: Sustainable Travel Tips and Eco-Friendly Destinations</h4>
+                        <p>Learn how to reduce your environmental impact while exploring the 
+                            world, and discover eco-friendly destinations that prioritize 
+                            sustainability and conservation.</p>
+                        <button>Read More</button>
+                    </div>
+                </figure>
+                <figure class="blogArticle adventureBlog">
+                    <img src="imgBlog/skydiving.jpg" alt="Free fall jumper soars through the air towards earth">
+                    <div class="blogInfo">
+                        <h5>Adventure</h5>
+                        <h4>Adventure Awaits: Extreme Sports and Thrilling Activities to Add to Your Bucket List</h4>
+                        <p>From bungee jumping to skydiving, explore the world's most thrilling 
+                            and exhilarating activities that are sure to get your adrenaline pumping.</p>
+                        <button>Read More</button>
+                    </div>
+                </figure>
+            </article>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="companyInfo">
+            <a href="index.html"><img src="IMG/ReadySetTravel.png" alt="ReadySetTravel Logo" id="invertLogo"></a>
+            <p>We can provide you with the best advice and tops for your dream trip.</p>
+            <div class="socialMedia">
+                <a href="http://www.facebook.com"><img src="IMG/social-facebook.png" alt="Facebook Icon Leading to Facebook Page"></a>
+                <a href="http://www.instagram.com"><img src="IMG/social-instagram.png" alt="Instagram Icon Leading to Instagram Page"></a>
+                <a href="http://www.twitter.com"><img src="IMG/social-twitter.png" alt="Twitter Icon Leading to Twitter Page"></a>
+            </div>
+        </div>
+        <div class="contact">
+            <h4>Contact Us</h4>
+            <p id="address">1234 Address Street</p>
+            <p>Winter Park, FL 32792</p>
+            <p id="phone">123-456-7890</p>
+        </div>
+        <nav>
+            <h4 id="links">Links</h4>
+            <ul class="bottomNav">
+                <li><a href="about.html">About</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="tours.html">Discover</a></li>
+                <li><a href="blog.html">Blog</a></li>
+            </ul>
+        </nav>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>

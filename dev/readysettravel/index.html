@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ReadySetTravel</title>
+    <link rel="stylesheet" href="CSS/reset.css">
+    <link rel="stylesheet" href="CSS/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="headerBackground">
+        <article class="header">
+            <img src="IMG/ReadySetTravel.png" alt="ReadySetTravel Logo" id="logo">
+            <nav>
+                <ul class="topNav">
+                    <li class="navOptions"><a href="about.html">About</a></li>
+                    <li class="navOptions"><a href="destinations.html">Destinations</a></li>
+                    <li class="navOptions"><a href="tours.html">Tours</a></li>
+                    <li class="navOptions"><a href="blog.html">Blog</a></li>
+                    <li class="navOptions"><button type="button" id="bookTrip">Book a Trip</button></li>
+                </ul>
+            </nav>
+            <div class="dropNav">
+                <button onclick="myFunction()" class="dropbtn">Menu</button>
+                <div id="myDropdown" class="dropdownContent">
+                    <a href="about.html">About</a>
+                    <a href="destinations.html">Destinations</a>
+                    <a href="tours.html">Tours</a>
+                    <a href="blog.html">Blog</a>
+                </div>
+            </div>
+        </article>
+        <figure id="mainPic">
+            <section id="headerText">
+                <h1>Book the trip of a lifetime</h1>
+                <h4>Get the best advice and tips for your dream trip</h4>
+            </section>
+        </figure>
+    </header>
+    <main>
+        <section class="search">
+            <h3>Where do you want to go?</h3>
+            <form action="#">
+                <label for="searchBar"></label>
+                <input type="search" id="searchBar" placeholder="         Enter a destination">
+                <label for="submitSearch"></label>
+                <input type="submit" id="submitSearch" value="Search">
+            </form>
+        </section>
+        <section class="trending">
+            <h3>Trending Tours</h3>
+            <h5>Get out there and experience some adventure!</h5>
+            <article class="tours">
+                <figure class="tourTile">
+                    <img src="IMG/tour-mountainHiking.jpg" alt="Hiking on the Alps">
+                    <h4>Alps Mountain Hiking Tour</h4>
+                    <h5>4 days | 10 stops</h5>
+                    <div class="tourBook">
+                        <h4>$1500</h4>
+                        <button type="button">Book Now</button>
+                    </div>
+                </figure>
+                <figure class="tourTile">
+                    <img src="IMG/tour-snorkel.jpg" alt="Snorkling on the Barrier Reef">
+                    <h4>Snorkle the Barrier Reef Tour</h4>
+                    <h5>2 days | 2 stops</h5>
+                    <div class="tourBook">
+                        <h4>$1500</h4>
+                        <button type="button">Book Now</button>
+                    </div>
+                </figure>
+                <figure class="tourTile">
+                    <img src="IMG/tour-pyramids.jpg" alt="Camel Riding at the Pyramids">
+                    <h4>Tour the Pyramids on Camelback</h4>
+                    <h5>2 days | 2 stops</h5>
+                    <div class="tourBook">
+                        <h4>$1500</h4>
+                        <button type="button">Book Now</button>
+                    </div>
+                </figure>
+            </article>
+        </section>
+        <section class="perfectTrip">
+            <h3>Plan the <span id="orangeText">Perfect Trip</span></h3>
+            <h5>We take care of it all so you can get out there and experience some adventure!</h5>
+            <article class="planning">
+                <figure class="planType">
+                    <img src="IMG/icon-flights.png" alt="Flights">
+                    <p>Flights</p>
+                </figure>
+                <figure class="planType">
+                    <img src="IMG/icon-transport.png" alt="Transportation">
+                    <p>Transportation</p>
+                </figure>
+                <figure class="planType">
+                    <img src="IMG/icon-guide.png" alt="Travel Guides">
+                    <p>Guides</p>
+                </figure>
+            </article>
+        </section>
+        <section class="destinations">
+            <h3>Top Notch Destinations</h3>
+            <h5>These places are on everyone's bucket list</h5>
+            <div class="row">
+                <div class="column">
+                    <div class="textContainer">
+                        <div class="bottom-left">Machu Pichhu</div>
+                        <div class="bottom-left-second">Peru</div>
+                        <img src="IMG/destinations-machu.jpg" alt="Machu Picchu, Peru" id="peru">
+                    </div>
+                    <div class="textContainer">
+                        <div class="bottom-left">Paris</div>
+                        <div class="bottom-left-second">France</div>
+                        <img src="IMG/destinations-paris.jpg" alt="Paris, France" id="france">
+                    </div>
+                </div>
+                <div class="column">
+                    <div class="textContainer">
+                        <div class="bottom-left">Rome</div>
+                        <div class="bottom-left-second">Italy</div>
+                        <img src="IMG/destinations-rome.jpg" alt="Rome, Italy" id="italy">
+                    </div>
+                </div>
+                <div class="column">
+                    <div class="textContainer">
+                        <div class="bottom-left">Sydney</div>
+                        <div class="bottom-left-second">Australia</div>
+                        <img src="IMG/destinations-sydney.jpg" alt="Sydney, Australia" id="australia">
+                    </div>
+                    <div class="textContainer">
+                        <div class="bottom-left">Rio de Janeiro</div>
+                        <div class="bottom-left-second">Brazil</div>
+                        <img src="IMG/destinations-rio.jpg" alt="Rio de Janeiro, Brazil" id="brazil">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="companyInfo">
+            <img src="IMG/ReadySetTravel.png" alt="ReadySetTravel Logo" id="invertLogo">
+            <p>We can provide you with the best advice and tops for your dream trip.</p>
+            <div class="socialMedia">
+                <a href="http://www.facebook.com"><img src="IMG/social-facebook.png" alt="Facebook Icon Leading to Facebook Page"></a>
+                <a href="http://www.instagram.com"><img src="IMG/social-instagram.png" alt="Instagram Icon Leading to Instagram Page"></a>
+                <a href="http://www.twitter.com"><img src="IMG/social-twitter.png" alt="Twitter Icon Leading to Twitter Page"></a>
+            </div>
+        </div>
+        <div class="contact">
+            <h4>Contact Us</h4>
+            <p id="address">1234 Address Street</p>
+            <p>Winter Park, FL 32792</p>
+            <p id="phone">123-456-7890</p>
+        </div>
+        <nav>
+            <h4 id="links">Links</h4>
+            <ul class="bottomNav">
+                <li><a href="about.html">About</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="tours.html">Discover</a></li>
+                <li><a href="blog.html">Blog</a></li>
+            </ul>
+        </nav>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>

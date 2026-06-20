@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Tours - ReadySetTravel</title>
+        <link rel="stylesheet" href="CSS/reset.css">
+        <link rel="stylesheet" href="CSS/styles.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    </head>
+<body>
+    <header class="headerBackground">
+        <article class="header" id="aboutHeader">
+            <a href="index.html"><img src="IMG/ReadySetTravel.png" alt="ReadySetTravel Logo" id="logo"></a>
+            <nav>
+                <ul class="topNav">
+                    <li class="navOptions"><a href="about.html">About</a></li>
+                    <li class="navOptions"><a href="destinations.html">Destinations</a></li>
+                    <li class="navOptions"><a href="tours.html" style="font-weight: 600;">Tours</a></li>
+                    <li class="navOptions"><a href="blog.html">Blog</a></li>
+                    <li class="navOptions"><button type="button" id="bookTrip">Book a Trip</button></li>
+                </ul>
+            </nav>
+            <div class="dropNav">
+                <button onclick="myFunction()" class="dropbtn">Menu</button>
+                <div id="myDropdown" class="dropdownContent">
+                    <a href="about.html">About</a>
+                    <a href="destinations.html">Destinations</a>
+                    <a href="tours.html">Tours</a>
+                    <a href="blog.html">Blog</a>
+                </div>
+            </div>
+        </article>
+        <figure id="mainPic">
+            <section id="headerText">
+                <h1>Experience the World Like Never Before</h1>
+                <h4>We'll help you create an unforgettable experience that will leave you longing for more.</h4>
+            </section>
+        </figure>
+    </header>
+    <main>
+        <section class="tourIntro">
+            <h5>Booking unique tours is a great way to make the most out of your travel experience. These tours provide an opportunity to explore 
+                new destinations, learn about local cultures, and engage in exciting activities that are not typically included in traditional travel 
+                itineraries. From hot air balloon rides over Cappadocia to cooking classes in Florence, unique tours offer something for everyone. 
+                By booking these experiences through a reputable travel agency like ReadySetTravel, you can ensure that your tour is safe, 
+                enjoyable, and tailored to your preferences. So why settle for a generic tour when you can book something truly unique and 
+                unforgettable?</h5>
+        </section>
+        <section class="tourExamples">
+            <figure class="tourTypes">
+                <img src="imgTours/balloons.jpg" alt="Hot Air Balloon soaring through a mountain range">
+                <article class="tourInfo">
+                    <h3>Hot Air Balloon Ride</h3>
+                    <p>Experience the stunning landscapes of Cappadocia 
+                        from above on a hot air balloon ride.</p>
+                    <div class="tourLocation">
+                        <p>2 Days | 1 Night</p>
+                        <img src="imgTours/mapPin.png" alt="Map Marker">
+                        <p>Cappadocia, Tukey</p>
+                    </div>
+                </article>
+                <article class="tourPrice">
+                    <h3>$1,000</h3>
+                    <h4>Per Person</h4>
+                    <button class="bookNow">Book Now</button>
+                </article>
+            </figure>
+            <figure class="tourTypes">
+                <img src="imgTours/mantaray.jpg" alt="Manta Ray swimming towards the surface">
+                <article class="tourInfo">
+                    <h3>Snorkeling with Manta Rays</h3>
+                    <p>Swim with the majestic manta rays in the crystal-clear 
+                        waters off the coast of Nusa Penida.</p>
+                    <div class="tourLocation">
+                        <p>3 Days | 2 Nights</p>
+                        <img src="imgTours/mapPin.png" alt="Map Marker">
+                        <p>Nusa Penida, Indonesia</p>
+                    </div>
+                </article>
+                <article class="tourPrice">
+                    <h3>$1,500</h3>
+                    <h4>Per Person</h4>
+                    <button class="bookNow">Book Now</button>
+                </article>
+            </figure>
+            <figure class="tourTypes">
+                <img src="imgTours/aurora.jpg" alt="Aurora borialis over the landscape">
+                <article class="tourInfo">
+                    <h3>Northern Lights Tour</h3>
+                    <p>Witness the breathtaking beauty of the Northern 
+                        Lights on a tour of Tromso, Norway.</p>
+                    <div class="tourLocation">
+                        <p>3 Days | 2 Nights</p>
+                        <img src="imgTours/mapPin.png" alt="Map Marker">
+                        <p>Tromoso, Norway</p>
+                    </div>
+                </article>
+                <article class="tourPrice">
+                    <h3>$1,700</h3>
+                    <h4>Per Person</h4>
+                    <button class="bookNow">Book Now</button>
+                </article>
+            </figure>
+            <figure class="tourTypes">
+                <img src="imgTours/canoeing.jpg" alt="Canoeing between rocky cliffs">
+                <article class="tourInfo">
+                    <h3>Island Hopping</h3>
+                    <p>Explore the stunning islands and crystal-clear waters 
+                        of El Nido on a day-long island hopping tour.p>
+                    <div class="tourLocation">
+                        <p>1 Day | 1 Night</p>
+                        <img src="imgTours/mapPin.png" alt="Map Marker">
+                        <p>El Nido, Philippines</p>
+                    </div>
+                </article>
+                <article class="tourPrice">
+                    <h3>$1,200</h3>
+                    <h4>Per Person</h4>
+                    <button class="bookNow">Book Now</button>
+                </article>
+            </figure>
+            <figure class="tourTypes">
+                <img src="imgTours/grandcanyon.jpg" alt="View of the Grand Canyon from inside the cockpit of a helicopter">
+                <article class="tourInfo">
+                    <h3>Helicopter Tour</h3>
+                    <p>See the Grand Canyon from a different perspective on a helicopter tour.</p>
+                    <div class="tourLocation">
+                        <p>1 Day | 2 Nights</p>
+                        <img src="imgTours/mapPin.png" alt="Map Marker">
+                        <p>Grand Canyon, USA</p>
+                    </div>
+                </article>
+                <article class="tourPrice">
+                    <h3>$800</h3>
+                    <h4>Per Person</h4>
+                    <button class="bookNow">Book Now</button>
+                </article>
+            </figure>
+            <figure class="tourTypes">
+                <img src="imgTours/serenegeti.jpg" alt="Jeep driving over the Serengeti towards the sunset">
+                <article class="tourInfo">
+                    <h3>Wildlife Safari</h3>
+                    <p>Embark on a wildlife safari in the Serengeti, home to 
+                        some of Africa's most iconic animals.</p>
+                    <div class="tourLocation">
+                        <p>3 Days | 2 Nights</p>
+                        <img src="imgTours/mapPin.png" alt="Map Marker">
+                        <p>Serengeti, Tanzania</p>
+                    </div>
+                </article>
+                <article class="tourPrice">
+                    <h3>$2,000</h3>
+                    <h4>Per Person</h4>
+                    <button class="bookNow">Book Now</button>
+                </article>
+            </figure>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="companyInfo">
+            <a href="index.html"><img src="IMG/ReadySetTravel.png" alt="ReadySetTravel Logo" id="invertLogo"></a>
+            <p>We can provide you with the best advice and tops for your dream trip.</p>
+            <div class="socialMedia">
+                <a href="http://www.facebook.com"><img src="IMG/social-facebook.png" alt="Facebook Icon Leading to Facebook Page"></a>
+                <a href="http://www.instagram.com"><img src="IMG/social-instagram.png" alt="Instagram Icon Leading to Instagram Page"></a>
+                <a href="http://www.twitter.com"><img src="IMG/social-twitter.png" alt="Twitter Icon Leading to Twitter Page"></a>
+            </div>
+        </div>
+        <div class="contact">
+            <h4>Contact Us</h4>
+            <p id="address">1234 Address Street</p>
+            <p>Winter Park, FL 32792</p>
+            <p id="phone">123-456-7890</p>
+        </div>
+        <nav>
+            <h4 id="links">Links</h4>
+            <ul class="bottomNav">
+                <li><a href="about.html">About</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="tours.html">Discover</a></li>
+                <li><a href="blog.html">Blog</a></li>
+            </ul>
+        </nav>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>

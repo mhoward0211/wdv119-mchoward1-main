@@ -1,0 +1,88 @@
+header{
+    background-color: #c7b198;
+    width: fill;
+}
+
+body{
+    background-color: #596D78;
+    font-size: 16px;
+}
+
+footer{
+    background-color: #c7b198;
+}
+
+h1{
+    font-family: 'Titillium Web', sans-serif;
+    color: #f0ece2;
+}
+
+h2{
+    font-family: 'Playfair Display', serif;
+    color: #f0ece2;
+}
+
+p{
+    font-family: 'Martel', serif;
+    color: #f0ece2;
+}
+
+ul{
+    color: #f0ece2;
+    font-family: 'Martel', serif;
+}
+
+#topNav, #botNav{
+    color: #020303;
+}
+
+#branded, #bmi, #challenge, #forms{
+    background-color: #f0ece2;
+}
+
+#email{
+    width: 439px;
+}
+
+#submit:hover{
+    background-color: #596D78;
+    border-color: #c7b198;
+    border-width: 5px;
+    box-shadow: inset;
+    color: #f0ece2;
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+#submit{
+    background-color: #f0ece2;
+    color: #596D78;
+    border-color: #c7b198;
+    box-shadow: inset;
+    border-width: 5px;
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+#selfPortrait{
+    border-color: #f0ece2;
+    border-width: 7px;
+    box-shadow: inset;
+    height: 200px;
+    width:auto;
+}
+
+@media (max-width: 1023px) {
+    #selfPortrait{
+        width: 200px;
+        height: auto;
+    }
+}
+
+#tileOne, #tileTwo, #tileThree, #tileFour{
+    color: #596D78;
+}
+
+#footerInfo{
+    color: #596D78;
+}

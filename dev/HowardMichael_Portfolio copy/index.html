@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Michael Howard Portfolio</title>
+    <!--Styles / Stylesheets-->
+    <link rel="stylesheet" href="CSS/styles.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!--Fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Martel&display=swap" rel="stylesheet"> 
+    <!--Icons-->
+    <script src="https://kit.fontawesome.com/d620d79ca7.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <header class="flex flex-row p-3 justify-between grow w-full m-0">
+        <nav class="flex flex-col sm:flex-row p-3 sm:space-x-6 justify-center content-center place-items-center" id="topNav">
+            <a href="#about">About Me</a>
+            <a href="#examples">My Work</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact Me</a>
+        </nav>
+        <img src="IMG/Personal Logo.png" alt="Michael Howard Logo" class="h-20">
+    </header>
+    <main class="p-2.5">
+        <section id="heading">
+            <h1 class="text-3xl p-5 mb-10 text-center">Michael Howard Portfolio</h1>
+        </section>
+        <section class="flex flex-col lg:flex-row text-left lg:text-right justify-end mt-5" id="about">
+            <img src="IMG/headshot.jpg" alt="Photo of myself" id="selfPortrait">
+            <div class="flex flex-col">
+                <h2 class="text-xl p-3"><i class="fa-solid fa-user fa-xl" style="color: #dfd3c3;"></i> About Me</h2>
+                <p class="text-sm p-3">My name is Michael Howard. I am currently a student at Full Sail University studying web development and design. I am married with one son, and we live with our
+                two puppies, and numerous fish. Aside from being a full-time student, I also work full time in tech support for a small internet company. In our spare time, my
+                family enjoys going on hikes and being outdoors. We frequently find new and exciting places to explore. My son and I also enjoy the occasional video game binge
+                together. I also play the piano and ukelele, and I'm also in the process of learning guitar. I like to bring my personality into my designs by adding a splash of
+                nature in all my creations.
+                </p>
+            </div>
+        </section>
+        <section class="mt-5" id="examples">
+            <h2 class="text-xl p-3"><i class="fa-solid fa-pen-nib fa-xl" style="color: #dfd3c3;"></i> Examples of My Work</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-2.5">
+                <div class="flex md:flex-rows flex-col p-3" id="branded">
+                    <a href="https://codepen.io/mchoward1/pen/ExOyved"><img src="IMG/Branded.png" alt="Link to Branded Website Project" class="w-stretch"></a>
+                    <p class="text-center pt-3 text-sm" id="tileOne">Branded Website Project</p>
+                </div>
+                <div class="flex md:flex-rows flex-col p-3" id="bmi">
+                    <a href="/Users/michaelhoward/Desktop/DEV1001/Howard_Michael_CE07.zip" download><img src="IMG/BMI.png" alt="Link to BMI Calculator" class="w-stretch"></a>
+                    <p class="text-center pt-3 text-sm" id="tileTwo">Body Mass Index Calculator</p>
+                </div>
+                <div class="flex md:flex-rows flex-col p-3" id="challenge">
+                    <a href="https://codepen.io/mchoward1/pen/mdQdMBj"><img src="IMG/Challenge.png" alt="Link to HTML Challenge Project" class="w-stretch"></a>
+                    <p class="text-center pt-3 text-sm" id="tileThree">HTML Challenge Project</p>
+                </div>
+                <div class="flex md:flex-rows flex-col p-3" id="forms">
+                    <a href="/Users/michaelhoward/Desktop/DEV1001/Howard_Michael_CE06.zip" download><img src="IMG/Forms.png" alt="Link to HTML Forms Project" class="w-stretch"></a>
+                    <p class="text-center pt-3 text-sm" id="tileFour">HTML Forms Project</p>
+                </div>
+            </div>
+        </section>
+        <section id="skills" class="text-right mt-5">
+            <h2 class="text-xl p-3"><i class="fa-solid fa-code fa-xl" style="color: #dfd3c3;"></i> My Skills</h2>
+            <div class="flex flex-row text-right justify-end">
+                <ul class="p-3 text-sm"><u>Technical Skills</u>
+                    <li>HTML5</li>
+                    <li>CSS 3</li>
+                    <li>Tailwind CSS</li>
+                    <li>Javascript</li>
+                </ul>
+                <ul class="p-3 text-sm"><u>Other Skills</u>
+                    <li>Troubleshooting</li>
+                    <li>Microsoft Office</li>
+                    <li>Support Services</li>
+                    <li>Critical Thinking</li>
+                </ul>
+            </div>
+        </section>
+        <section class="mt-5 mb-5" id="contact">
+            <h2 class="text-xl p-3"><i class="fa-solid fa-address-card fa-xl" style="color: #dfd3c3;"></i> Contact Me</h2>
+            <p class="pt-3 pl-3 text-sm">To leave me a message, please fill out the form below.</p>
+            <form class="pt-3 pl-3" id="contactForm">
+                <input type="text" id="fname" name="fname" placeholder="First Name" class="mt-2">
+                <input type="text" id="lname" name="lname" placeholder="Last Name" class="mt-2"><br>
+                <input type="email" id="email" name="email" placeholder="Email Address" required class="mt-2 w-stretch"><br>
+                <textarea cols="41" rows="8" required class="mt-2" placeholder="Your Message"></textarea><br>
+                <button type="submit" id="submit" class="mt-2">Submit</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <nav class="flex flex-col sm:flex-row p-3 sm:space-x-6 justify-center content-center place-items-center" id="botNav">
+            <a href="#top">Back to Top</a>
+        </nav>
+    </footer>
+</body>
+</html>
